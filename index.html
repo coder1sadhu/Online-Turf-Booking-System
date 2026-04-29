@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>TurfBook Surat</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <h2 class="logo">⚽ TurfBook</h2>
+
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#turfs">Turfs</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="login.html" class="nav-btn"> Login </a>
+      </nav>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Book Surat's Best Turf In Seconds</h1>
+
+        <p>Cricket • Football • Box Cricket</p>
+
+        <a href="#turfs" class="main-btn"> Explore Turfs </a>
+      </div>
+    </section>
+
+    <section class="turfs" id="turfs">
+      <h2>Popular Surat Turfs</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>GreenBox Turf</h3>
+          <p>₹900 / Hour</p>
+          <button onclick="goToLogin('GreenBox Turf')">Book Slot</button>
+        </div>
+
+        <div class="card">
+          <h3>KickOff Arena</h3>
+          <p>₹1100 / Hour</p>
+          <button onclick="goToLogin('KickOff Arena')">Book Slot</button>
+        </div>
+
+        <div class="card">
+          <h3>Goal Arena</h3>
+          <p>₹1000 / Hour</p>
+          <button onclick="goToLogin('Goal Arena')">Book Slot</button>
+        </div>
+
+        <div class="card">
+          <h3>Royal Cricket Turf</h3>
+          <p>₹1200 / Hour</p>
+          <button onclick="goToLogin('Royal Cricket Turf')">Book Slot</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking" id="booking">
+      <h2>Book Your Slot</h2>
+
+      <form id="bookingForm">
+        <input type="text" id="name" placeholder="Enter Name" required />
+
+        <select id="turf">
+          <option>GreenBox Turf</option>
+          <option>KickOff Arena</option>
+          <option>Goal Arena</option>
+          <option>Royal Cricket Turf</option>
+        </select>
+
+        <input type="date" id="date" required />
+
+        <select id="slot">
+          <option>6 AM - 7 AM</option>
+          <option>7 AM - 8 AM</option>
+          <option>6 PM - 7 PM</option>
+          <option>7 PM - 8 PM</option>
+        </select>
+
+        <button type="submit">Confirm Booking</button>
+      </form>
+
+      <div id="message"></div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>Why Choose Us?</h2>
+
+      <div class="features">
+        <div class="feature">🏟 Premium Turfs</div>
+
+        <div class="feature">⚡ Instant Booking</div>
+
+        <div class="feature">💳 Easy Payments</div>
+
+        <div class="feature">📍 Surat Locations</div>
+      </div>
+    </section>
+
+    <footer id="contact">
+      <h3>TurfBook Surat</h3>
+      <p>Software Engineering Mini Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

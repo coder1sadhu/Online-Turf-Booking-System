@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+<title>Payment</title>
+
+<link rel="stylesheet"
+href="style.css">
+</head>
+<body>
+
+<section class="payment-page">
+
+<div class="pay-box">
+
+<h1>Payment Gateway</h1>
+
+<h2>
+Booking Amount:
+₹1000
+</h2>
+
+<input
+id="card"
+placeholder="Card Number"
+>
+
+<input
+id="holder"
+placeholder="Card Holder Name"
+>
+
+<input
+id="cvv"
+placeholder="CVV"
+>
+
+<button onclick="makePayment()">
+Pay Now
+</button>
+
+<p id="payMsg"></p>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

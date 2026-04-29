@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+<title>Slot Booking</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<h2>⚽ TurfBook</h2>
+
+<ul>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="index.html">Home</a></li>
+</ul>
+</nav>
+
+
+
+<section class="booking-page">
+
+<h1>Book Turf Slot</h1>
+
+<div class="slot-box">
+
+<select id="turfName">
+<option>GreenBox Turf</option>
+<option>KickOff Arena</option>
+<option>Goal Arena</option>
+</select>
+
+
+<input
+type="date"
+id="bookDate"
+>
+
+
+<select id="timeSlot">
+<option>6 AM-7 AM</option>
+<option>7 AM-8 AM</option>
+<option>6 PM-7 PM</option>
+<option>7 PM-8 PM</option>
+</select>
+
+
+<button onclick="checkBooking()">
+Check Availability
+</button>
+
+
+<button onclick="confirmBooking()">
+Book Slot
+</button>
+
+<p id="slotMsg"></p>
+
+</div>
+
+
+
+<h2>Booked Slots</h2>
+
+<div id="bookingList">
+</div>
+
+<a href="payment.html" class="main-btn">
+Proceed To Payment
+</a>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

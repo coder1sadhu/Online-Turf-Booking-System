@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<nav>
+<h2>⚽ TurfBook</h2>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="booking.html">Book slots</a></li>
+<li><a href="admin.html">Admin</a></li>
+<li><a href="reviews.html">Reviews</a></li>
+<li><a href="payment.html">Payments</a></li>
+</ul>
+
+<button onclick="logout()">
+Logout
+</button>
+
+</nav>
+
+
+
+<section class="dashboard">
+
+<h1 id="welcome"></h1>
+
+<div class="dash-grid">
+
+<div class="dash-card">
+<h2 id="userBookings">0</h2>
+<p>Total Bookings</p>
+</div>
+
+<div class="dash-card">
+<h2 id="matches">0</h2>
+<p>Upcoming Matches</p>
+</div>
+
+<div class="dash-card">
+<h2 id="payments">0</h2>
+<p>Total Payments</p>
+</div>
+
+</div>
+
+
+<h2 class="recent-title">
+Recent Bookings
+</h2>
+
+<table>
+
+<tr>
+<th>Turf</th>
+<th>Date</th>
+<th>Slot</th>
+</tr>
+
+<tr>
+<td>GreenBox</td>
+<td>10-05-26</td>
+<td>6 PM</td>
+</tr>
+
+<tr>
+<td>KickOff</td>
+<td>12-05-26</td>
+<td>7 PM</td>
+</tr>
+
+</table>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
